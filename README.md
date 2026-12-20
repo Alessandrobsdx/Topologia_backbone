@@ -6,7 +6,31 @@ Topologia backbone
 
  ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/topologia.png)
 
-#vSRX-1
+# vSRX-1
 
 
  ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/vSRX-1.png)
+
+# vSRX-2
+
+ ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/vSRX-2.png)
+
+
+# vSRX-2
+
+ ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/vSRX-3.png)
+
+
+ # eVOS
+
+ ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/eVOS.png)
+
+
+  # eVOS2
+
+ ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/eVOS2.png)
+
+
+  # eVOS3
+
+ ![alt text](https://github.com/Alessandrobsdx/Topologia_backbone/blob/main/eVOS3.png)
